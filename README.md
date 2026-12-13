@@ -2,7 +2,9 @@
 
 **Proof of Intelligence: AI Ideathon · Build a Subnet**
 
-OpenTask 研究如何让 AI 组织陌生人共同完成一笔可验收的订单。Miner 提交分工、依赖、报价与验收条件，Validator 重放验证，参与者可保留模块的后续授权权益。
+**多个 AI 竞争分工方案，十个陌生人合作交付。** 客户只委托一支团队执行。下一单复用成果时，模块作者可以收取约定的授权费，也可以拒绝。
+
+Miner 提交分工、依赖、报价与验收条件，Validator 重放验证，参与者可保留模块的后续授权权益。
 
 [交互原型](https://opentask-poi-2026.sharp-ridge-0206.chatgpt.site/) · [完整提案](https://opentask-poi-2026.sharp-ridge-0206.chatgpt.site/proposal/) · [Demo Deck](https://opentask-poi-2026.sharp-ridge-0206.chatgpt.site/deck/)
 

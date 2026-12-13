@@ -221,7 +221,7 @@ function decline(){
 const heading=(title,subtitle)=>`<div class="intro"><div><h1>${title}</h1><p>${subtitle}</p></div></div>`;
 const back=(id,label)=>`<button class="link" data-act="${id}">← 返回${label}</button>`;
 function brief(){
- return heading('OpenTask 把一个需求拆成陌生人能领取的任务','子网产出一份可执行的协作计划，列清谁做什么、交给谁、如何验收。全程用本地规则模拟 AI。')+`
+ return heading('多个 AI 竞争分工方案，十个陌生人合作交付','客户只需选一份计划，参与者无需重复试做。<strong style="color:#164dcc">下一单要复用你的模块，你可以收授权费，也可以拒绝。</strong>')+`
  <section class="board brief">
    <div class="request">
      <div class="identity"><span>陈</span><div><strong>陈悦</strong><p>需求方 · 硬件工程师</p></div></div>
