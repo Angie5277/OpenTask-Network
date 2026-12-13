@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>OpenTask · 跨项目协作工作台</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="engine.js"></script>
+  <script defer src="planning.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><path fill="#2554f5" d="M2 10 18 1l16 9-8 4.5L18 10l-8 4.5V24l-8-4.5zM2 26l8-4.5 8 4.5 8-4.5V12l8 4.5V26l-16 9z"/><path fill="#45beb3" d="m12 15 6-3.4 6 3.4v6l-6 3.4-6-3.4z"/></svg>OpenTask</div>
+      <span class="cap">赛道一　·　Build a Subnet</span>
+      <div class="spacer"></div><span class="demo">模拟数据</span>
+      <button data-act="network"><i data-icon="net"></i><span>Bittensor </span>机制</button>
+      <button data-act="reset"><i data-icon="reset"></i>重置</button>
+    </nav>
+  </header>
+  <main>
+    <div class="tour" aria-label="路演快速切换" role="group">
+      <span>路演快切 · 预置样例</span>
+      <button data-act="preset0">01 发需求</button>
+      <button data-act="preset1">02 拆单</button>
+      <button data-act="preset2">03 领取</button>
+      <button data-act="preset3">04 协作</button>
+      <button data-act="preset4">05 验收</button>
+      <button data-act="preset5">06 终章</button>
+    </div>
+    <div id="story" aria-live="polite"></div>
+    <div id="finale" hidden>
+    <div class="intro">
+      <div><h1>团队解散后，成果仍能带来收入</h1>
+      <p>新客户按授权复用已有模块，原作者无需重新加入团队。</p></div>
+      <div class="tabs" aria-label="项目 B 生产方式">
+        <button data-act="use" aria-pressed="true">复用模块</button>
+        <button data-act="build" aria-pressed="false">全部重做</button>
+      </div>
+    </div>
+    <section class="board">
+      <div id="diagram" aria-live="polite"></div>
+      <div id="receipt"></div>
+    </section>
+    <div class="details">
+      <button data-act="newbie"><i data-icon="user"></i><strong>新人的第一单</strong><span>资格抽签与匿名交付</span><i data-icon="arrow"></i></button>
+      <button data-act="review"><i data-icon="check"></i><strong>独立检查悬赏</strong><span>检查者也能获得报酬</span><i data-icon="arrow"></i></button>
+      <button data-act="dispute"><i data-icon="timeline"></i><strong>拒付与复核</strong><span>查看订单争议时间线</span><i data-icon="arrow"></i></button>
+    </div>
+    <button class="link back" data-act="delivery">← 返回首单验收</button>
+    </div>
+    <footer><span>OpenTask　/　Build a Subnet</span><span>本地规则模拟 · 未调用真实 AI、区块链或支付服务</span></footer>
+  </main>
+  <dialog id="dialog" aria-labelledby="title">
+    <div class="head"><h2 id="title"></h2><button data-act="close" aria-label="关闭"><i data-icon="close"></i></button></div>
+    <div id="content"></div>
+  </dialog>
+</body>
+</html>
